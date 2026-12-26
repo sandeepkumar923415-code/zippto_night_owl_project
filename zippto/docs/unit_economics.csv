@@ -1,0 +1,13 @@
+city,band,orders,cm_per_order,after_refunds
+Bengaluru,00-04 night,10070,-1.77,-15.06
+Bengaluru,06-22,43722,97.91,87.43
+Bengaluru,22-24,4957,88.85,78.07
+Gurugram,00-04 night,5239,-50.65,-63.53
+Gurugram,06-22,23159,98.46,87.97
+Gurugram,22-24,2611,90.26,81.07
+Hyderabad,00-04 night,5061,-52.14,-63.64
+Hyderabad,06-22,23025,97.78,87.64
+Hyderabad,22-24,2556,91.37,81.36
+Mumbai,00-04 night,8973,-9.41,-22.73
+Mumbai,06-22,39821,97.91,87.52
+Mumbai,22-24,4532,90.41,78.77
